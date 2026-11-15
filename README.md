@@ -1,5 +1,5 @@
 <h1 align="center">I'm Lonely Acheng</h1>
-<p align="center">a.k.a. ImAcheng / ItzAcheng / 阿程</p>
+<p align="center">a.k.a. ImAcheng / ItzAcheng</p>
 <p align="center">Competitor of National Skills - Software Application Development</p>
 
 ### Skills
