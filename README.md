@@ -16,6 +16,3 @@ C++ / C# / Python
 | Home Drive | Self-hosted cloud storage solution | C# / Win Forms / ASP.NET API / Electron | [Released](https://github.com/ImAcheng/HomeDrive) |
 | uChat | Self-hosted chatting system | C# / Win Forms / ASP.NET API | [Released](https://github.com/ImAcheng/uChat) |
 | Local Judge | Local Code Judger | C# / Win Forms / ASP.NET API | Planned (Original File Lost) |
-
-###
-&copy; 2026 Lonely Acheng
